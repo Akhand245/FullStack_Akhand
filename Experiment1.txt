@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">JobFinder</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#jobs">Jobs</a></li>
+                    <li><a href="#companies">Companies</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Find Your Dream Job</h2>
+            <p>Discover thousands of job opportunities from top companies</p>
+            <div class="search-box">
+                <input type="text" placeholder="Job title, skills or company">
+                <input type="text" placeholder="Location">
+                <button>Search Jobs</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="jobs" class="jobs-section">
+        <div class="container">
+            <h2>Latest Job Openings</h2>
+            <div class="jobs-grid">
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Frontend Developer</h3>
+                        <span class="company">TechCorp</span>
+                    </div>
+                    <div class="job-details">
+                        <p><strong>Location:</strong> Noida, UP</p>
+                        <p><strong>Type:</strong> Full-time</p>
+                        <p><strong>Salary:</strong> ₹8-12 LPA</p>
+                    </div>
+                    <button class="apply-btn">Apply Now</button>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Backend Developer</h3>
+                        <span class="company">Innovate Solutions</span>
+                    </div>
+                    <div class="job-details">
+                        <p><strong>Location:</strong> Remote</p>
+                        <p><strong>Type:</strong> Contract</p>
+                        <p><strong>Salary:</strong> ₹10-15 LPA</p>
+                    </div>
+                    <button class="apply-btn">Apply Now</button>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>UI/UX Designer</h3>
+                        <span class="company">DesignHub</span>
+                    </div>
+                    <div class="job-details">
+                        <p><strong>Location:</strong> Bangalore</p>
+                        <p><strong>Type:</strong> Full-time</p>
+                        <p><strong>Salary:</strong> ₹6-10 LPA</p>
+                    </div>
+                    <button class="apply-btn">Apply Now</button>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Data Analyst</h3>
+                        <span class="company">DataWorks</span>
+                    </div>
+                    <div class="job-details">
+                        <p><strong>Location:</strong> Mumbai</p>
+                        <p><strong>Type:</strong> Full-time</p>
+                        <p><strong>Salary:</strong> ₹7-11 LPA</p>
+                    </div>
+                    <button class="apply-btn">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer id="contact">
+        <div class="container">
+            <p>&copy; 2026 JobFinder.JOB MIL JAEGI . | Noida, Uttar Pradesh</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+
+
